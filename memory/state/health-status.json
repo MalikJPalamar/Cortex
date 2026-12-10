@@ -1,12 +1,12 @@
 {
-  "timestamp": "2026-12-09T20:00:24Z",
+  "timestamp": "2026-12-10T04:00:18Z",
   "overall": "healthy",
   "system": {
     "disk_percent": 75,
     "disk_status": "ok",
     "memory_percent": 28,
     "memory_status": "ok",
-    "uptime": "up 7 weeks, 4 days, 9 hours, 0 minutes"
+    "uptime": "up 7 weeks, 4 days, 17 hours, 0 minutes"
   },
   "services": {
     "docker_running": 9,
@@ -17,7 +17,7 @@
   "repo": {
     "git_clean": false,
     "commits_ahead": 0,
-    "last_dev_loop": "2026-12-09",
-    "last_dev_loop_ok": true
+    "last_dev_loop": "2026-12-10",
+    "last_dev_loop_ok": false
   }
 }
