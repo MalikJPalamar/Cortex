@@ -1,15 +1,15 @@
 {
-  "timestamp": "2026-12-11T12:00:22Z",
-  "overall": "healthy",
+  "timestamp": "2026-12-11T20:00:21Z",
+  "overall": "degraded",
   "system": {
-    "disk_percent": 75,
-    "disk_status": "ok",
-    "memory_percent": 28,
+    "disk_percent": 81,
+    "disk_status": "warning",
+    "memory_percent": 49,
     "memory_status": "ok",
-    "uptime": "up 7 weeks, 6 days, 1 hour, 0 minutes"
+    "uptime": "up 7 weeks, 6 days, 9 hours, 0 minutes"
   },
   "services": {
-    "docker_running": 9,
+    "docker_running": 14,
     "docker_status": "ok",
     "nanoclaw_up": false,
     "claude_auth": "oauth_token"
