@@ -1,12 +1,12 @@
 {
-  "timestamp": "2026-12-25T12:00:22Z",
+  "timestamp": "2026-12-25T20:00:22Z",
   "overall": "degraded",
   "system": {
     "disk_percent": 81,
     "disk_status": "warning",
     "memory_percent": 36,
     "memory_status": "ok",
-    "uptime": "up 9 weeks, 6 days, 1 hour, 0 minutes"
+    "uptime": "up 9 weeks, 6 days, 9 hours, 0 minutes"
   },
   "services": {
     "docker_running": 14,
