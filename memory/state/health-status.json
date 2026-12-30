@@ -1,15 +1,15 @@
 {
-  "timestamp": "2026-12-29T20:00:20Z",
+  "timestamp": "2026-12-30T04:00:22Z",
   "overall": "degraded",
   "system": {
     "disk_percent": 81,
     "disk_status": "warning",
-    "memory_percent": 37,
+    "memory_percent": 40,
     "memory_status": "ok",
-    "uptime": "up 10 weeks, 3 days, 9 hours, 0 minutes"
+    "uptime": "up 2 hours, 29 minutes"
   },
   "services": {
-    "docker_running": 14,
+    "docker_running": 12,
     "docker_status": "ok",
     "nanoclaw_up": false,
     "claude_auth": "oauth_token"
@@ -17,7 +17,7 @@
   "repo": {
     "git_clean": false,
     "commits_ahead": 0,
-    "last_dev_loop": "2026-12-29",
-    "last_dev_loop_ok": true
+    "last_dev_loop": "2026-12-30",
+    "last_dev_loop_ok": false
   }
 }
